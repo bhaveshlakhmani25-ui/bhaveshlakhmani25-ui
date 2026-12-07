@@ -61,6 +61,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **Bayora** 🥉 | Proves an AI red-team test was fair: blind red-vs-blue eval with a verifiable receipt | Python · eBPF |
+| **SignForge** | Builds sign-language datasets in the browser: consented capture, motion landmarks, smart "what to record next" | AI · Computer Vision · Web |
 | **Traffic Pulse India** | AI traffic intelligence for urban mobility | AI · Computer Vision |
 | **DentalPlan AI** | Treatment-planning copilot for dentists | AI · RAG · React · Supabase |
 | **Bharat Beyond** | AI tourism discovery that balances tourist crowds | AI · Next.js · Supabase |
