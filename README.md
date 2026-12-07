@@ -46,7 +46,7 @@
 |---|---|---|---|
 | **Hack in the Hills 2026** | [Bayora](https://github.com/bhaveshlakhmani25-ui/Bayora_HIH2026) | Team Lead · Developer | 🥉 **3rd place** of 16,000+ participants |
 | **Smart India Hackathon 2026** | Bharat Beyond | Co-Lead · Frontend & Backend | ✅ Qualified for Round 2 |
-| **Avishkar Hackathon** | — | Team Lead | ✅ Cleared Round 1 (PDF submission) |
+| **Avishkar Hackathon** | [SignForge](https://github.com/bhaveshlakhmani25-ui/signforge) | Team Lead | ✅ Cleared Round 1 (PDF submission) |
 | **Hack Divengers 2.0** | [Traffic Pulse India](https://github.com/bhaveshlakhmani25-ui/trafficpulse-india) | Solo | Participant |
 | **IBM Bob Hackathon** | [Change Rehearsal](https://github.com/bhaveshlakhmani25-ui/ibm-bob-hackathon) | Team Lead | Participant |
 
