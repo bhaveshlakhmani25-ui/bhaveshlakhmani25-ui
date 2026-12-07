@@ -9,8 +9,6 @@ You'll find me at hackathons, workshops and in open source, building, breaking a
 
 <p align="center">
   <br/>
-  <img src="https://count.getloli.com/@bhaveshlakhmani25-ui?name=bhaveshlakhmani25-ui&theme=moebooru&padding=6&offset=0&align=center&scale=1&pixelated=1&darkmode=auto" width="400px" alt="Profile visitors" />
-  <br/>
   <img width="400px" src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/stats.svg" alt="GitHub stats" />
   <img width="400px" height="170" src="https://streak-stats.demolab.com?user=bhaveshlakhmani25-ui&theme=tokyonight&hide_border=true" alt="GitHub streak" />
   <img width="400px" src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/top-langs.svg" alt="Most used languages" />
@@ -20,7 +18,7 @@ You'll find me at hackathons, workshops and in open source, building, breaking a
 
 ---
 
-<h2 align="center"><img src="assets/anime/eren.gif" height="64" alt="eren" />&nbsp; 🛠️ Languages · Frameworks · Tools &nbsp;<img src="assets/anime/allmight.gif" height="64" alt="allmight" /></h2>
+<h2 align="center"><img src="assets/anime/eren.gif" height="64" alt="eren" />&nbsp; 🛠️ Languages · Frameworks · Tools</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,react,nextjs,tailwind,nodejs,supabase,firebase,postgres,git,github,vscode,vercel&perline=8" alt="Tech stack" />
@@ -32,7 +30,7 @@ You'll find me at hackathons, workshops and in open source, building, breaking a
 
 ---
 
-<h2 align="center"><img src="assets/anime/isagi.gif" height="64" alt="isagi" />&nbsp; 🏆 Hackathons &nbsp;<img src="assets/anime/bakugo.gif" height="64" alt="bakugo" /></h2>
+<h2 align="center"><img src="assets/anime/isagi.gif" height="64" alt="isagi" />&nbsp; 🏆 Hackathons</h2>
 
 <div align="center">
 
@@ -41,11 +39,11 @@ You'll find me at hackathons, workshops and in open source, building, breaking a
 
 | Event | Project | Role | Result |
 |---|---|---|---|
-| **Hack in the Hills 2026** | [Bayora](https://github.com/bhaveshlakhmani25-ui/Bayora_HIH2026) | Team Lead · Developer | 🥉 **3rd place** of 16,000+ participants <img src="assets/anime/nagi.gif" height="40" alt="nagi" /> |
+| **Hack in the Hills 2026** | [Bayora](https://github.com/bhaveshlakhmani25-ui/Bayora_HIH2026) | Team Lead · Developer | 🥉 **3rd place** of 16,000+ participants |
 | **Smart India Hackathon 2026** | Bharat Beyond | Co-Lead · Frontend & Backend | ✅ Qualified for Round 2 |
-| **Avishkar Hackathon** | — | — | ✅ Cleared Round 1 (PDF submission) |
-| **Hack Divengers 2.0** | [Traffic Pulse India](https://github.com/bhaveshlakhmani25-ui/trafficpulse-india) | — | Participant |
-| **IBM Bob Hackathon** | [Change Rehearsal](https://github.com/bhaveshlakhmani25-ui/ibm-bob-hackathon) | — | Participant |
+| **Avishkar Hackathon** | — | Team Lead | ✅ Cleared Round 1 (PDF submission) |
+| **Hack Divengers 2.0** | [Traffic Pulse India](https://github.com/bhaveshlakhmani25-ui/trafficpulse-india) | Solo | Participant |
+| **IBM Bob Hackathon** | [Change Rehearsal](https://github.com/bhaveshlakhmani25-ui/ibm-bob-hackathon) | Team Lead | Participant |
 
 </div>
 
@@ -86,7 +84,7 @@ You'll find me at hackathons, workshops and in open source, building, breaking a
 
 ---
 
-<h2 align="center">💭 Dev Quote</h2>
+<h2 align="center"><img src="assets/anime/allmight.gif" height="64" alt="allmight" />&nbsp; 💭 Dev Quote</h2>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
