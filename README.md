@@ -2,10 +2,15 @@
 
 <h3>Hey, I'm Bhavesh 👋</h3>
 
-B.Tech CSE (AI/ML) student and **AI builder**: I turn ideas into working products with AI agents, automation, RAG and voice AI.<br/>
-You'll find me at hackathons, workshops and in open source, building, breaking and shipping.
+> *AI builder by day, hackathon goblin by night.*
 
-<b>BUILD → BREAK → LEARN → IMPROVE → SHIP</b>
+- 🧠 CSE (AI/ML) student who'd rather **ship it** than talk about it
+- 🤖 Teaching machines to talk, think and get stuff done: agents, voice AI, RAG, automations
+- 🏆 Took 🥉 at **Hack in the Hills 2026** out of 16,000+ (still not over it)
+- 🧑‍💻 Hackathons, workshops, open source: if there's a room full of builders, I'm in it
+- 🎌 Powered by anime and "just one more commit"
+
+`BUILD → BREAK → LEARN → IMPROVE → SHIP` *…repeat.*
 
 <p align="center">
   <br/>
