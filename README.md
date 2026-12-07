@@ -1,6 +1,6 @@
 <img align="right" width="260" src="assets/gojo.gif" alt="Gojo Satoru" />
 
-<h1>Hey, I'm Bhavesh 👋</h1>
+<h3>Hey, I'm Bhavesh 👋</h3>
 
 B.Tech CSE (AI/ML) student and **AI builder**: I turn ideas into working products with AI agents, automation, RAG and voice AI.<br/>
 You'll find me at hackathons, workshops and in open source, building, breaking and shipping.
