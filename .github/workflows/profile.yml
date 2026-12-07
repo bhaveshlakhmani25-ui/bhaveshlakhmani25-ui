@@ -1,0 +1,70 @@
+name: Profile cards
+
+# One job builds every generated image and pushes them to the `output` branch together;
+# separate workflows would overwrite each other's files there.
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: mkdir -p dist
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@v5.0.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman'
+          player_style: 'opportunistic'
+
+      - name: Inline ghost images (GitHub blocks external images inside SVGs)
+        run: |
+          python3 - <<'PY'
+          import re, base64, glob, urllib.request
+          for path in glob.glob("dist/pacman*.svg"):
+              svg = open(path, encoding="utf-8").read()
+              def inline(m):
+                  attr, url = m.group(1), m.group(2)
+                  try:
+                      data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15).read()
+                  except Exception as e:
+                      print(f"WARN: could not inline {url}: {e}")
+                      return m.group(0)
+                  mime = {"gif": "image/gif", "jpg": "image/jpeg", "jpeg": "image/jpeg", "svg": "image/svg+xml"}.get(url.lower().rsplit(".", 1)[-1], "image/png")
+                  return f'{attr}="data:{mime};base64,{base64.b64encode(data).decode()}"'
+              open(path, "w", encoding="utf-8").write(re.sub(r'(xlink:href|href)="(https?://[^"]+)"', inline, svg))
+          PY
+
+      - name: Push to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

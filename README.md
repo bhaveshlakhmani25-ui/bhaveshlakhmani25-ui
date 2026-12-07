@@ -1,307 +1,105 @@
-<div align="center">
-  <img src="assets/hero.svg" alt="Bhavesh Lakhmani - AI Builder and Developer" width="100%" />
-</div>
+<img align="right" width="260" src="assets/gojo.gif" alt="Gojo Satoru" />
 
-<br/><br/>
+<h1>Hey, I'm Bhavesh 👋</h1>
 
-<div align="center">
-  <img src="assets/divider.svg" width="100%" />
-</div>
+B.Tech CSE (AI/ML) student and **AI builder**: I turn ideas into working products with AI agents, automation, RAG and voice AI.<br/>
+You'll find me at hackathons, workshops and in open source, building, breaking and shipping.
 
-<br/><br/>
-### `>_ ABOUT ME`
-<br/>
+<b>BUILD → BREAK → LEARN → IMPROVE → SHIP</b>
 
-<table width="100%">
-  <tr>
-    <td width="65%" valign="middle">
-      <br/>
-      I'm <b>Bhavesh Lakhmani</b>, a B.Tech CSE (AI/ML) student focused on building AI products and continuously learning new programming languages and technologies.<br/><br/>
-      My interests span AI, automation, agents, RAG, and voice AI, with a focus on turning ideas into practical software.<br/><br/>
-      I believe in a simple philosophy: <b>BUILD → BREAK → LEARN → IMPROVE → SHIP</b>
-      <br/><br/>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="assets/avatar-placeholder.svg" alt="AI Builder - Bhavesh Lakhmani" width="300" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <br/>
+  <img src="https://count.getloli.com/@bhaveshlakhmani25-ui?name=bhaveshlakhmani25-ui&theme=moebooru&padding=6&offset=0&align=center&scale=1&pixelated=1&darkmode=auto" width="400px" alt="Profile visitors" />
+  <br/>
+  <img width="400px" src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/stats.svg" alt="GitHub stats" />
+  <img width="400px" height="170" src="https://streak-stats.demolab.com?user=bhaveshlakhmani25-ui&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="400px" src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/top-langs.svg" alt="Most used languages" />
+</p>
 
-<br/><br/>
+<br clear="both" />
 
-### `>_ CURRENTLY BUILDING`
-<br/>
+---
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <br/>
-      🤖 <b>AI AUTOMATION</b><br/>
-      Building intelligent workflows connecting AI models, tools and real-world actions.<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // ACTIVE</code>
-      <br/><br/>
-    </td>
-    <td width="50%">
-      <br/>
-      🎙️ <b>VOICE AI</b><br/>
-      Exploring conversational voice systems, speech interfaces and AI assistants.<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // EXPLORING</code>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <br/>
-      🧠 <b>RAG & AI AGENTS</b><br/>
-      Learning how retrieval, context, tools and agents work together.<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // LEARNING</code>
-      <br/><br/>
-    </td>
-    <td width="50%">
-      <br/>
-      ⚡ <b>FULL-STACK AI</b><br/>
-      Building complete applications where AI is part of the product.<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // BUILDING</code>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+<h2 align="center"><img src="assets/anime/eren.gif" height="64" alt="eren" />&nbsp; 🛠️ Languages · Frameworks · Tools &nbsp;<img src="assets/anime/allmight.gif" height="64" alt="allmight" /></h2>
 
-<br/><br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,react,nextjs,tailwind,nodejs,supabase,firebase,postgres,git,github,vscode,vercel&perline=8" alt="Tech stack" />
+</p>
 
-### `>_ TECH STACK`
-<br/>
+<p align="center">
+  <b>AI:</b> Generative AI · LLMs · RAG · AI Agents · Voice AI · AI Automation
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="30%"><b>LANGUAGES</b></td>
-    <td width="70%"><code>Python</code> · <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>C</code></td>
-  </tr>
-  <tr>
-    <td width="30%"><b>FRONTEND</b></td>
-    <td width="70%"><code>React</code> · <code>Next.js</code> · <code>Tailwind CSS</code></td>
-  </tr>
-  <tr>
-    <td width="30%"><b>BACKEND / DATABASE</b></td>
-    <td width="70%"><code>Node.js</code> · <code>Supabase</code> · <code>Firebase</code> · <code>PostgreSQL</code></td>
-  </tr>
-  <tr>
-    <td width="30%"><b>AI</b></td>
-    <td width="70%"><code>Generative AI</code> · <code>LLMs</code> · <code>RAG</code> · <code>AI Agents</code> · <code>Voice AI</code> · <code>AI Automation</code></td>
-  </tr>
-  <tr>
-    <td width="30%"><b>TOOLS</b></td>
-    <td width="70%"><code>Git</code> · <code>GitHub</code> · <code>Antigravity</code> · <code>Replit</code> · <code>Lovable</code> · <code>Google AI Studio</code></td>
-  </tr>
-</table>
+---
 
-<br/><br/>
-
-### `>_ SELECTED BUILDS`
-<br/>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <br/>
-      <code>PROJECT // TRAFFIC PULSE AI</code><br/>
-      ────────────────────────────<br/>
-      AI-powered traffic intelligence concept focused on understanding traffic conditions and improving urban mobility.<br/><br/>
-      <b>STACK:</b> AI · Traffic Intelligence · Computer Vision<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // ACTIVE</code>
-      <br/><br/>
-    </td>
-    <td width="50%">
-      <br/>
-      <code>PROJECT // DENTALPLAN AI</code><br/>
-      ────────────────────────────<br/>
-      AI treatment-planning copilot concept designed to help dentists organize clinical information and assist with treatment planning.<br/><br/>
-      <b>STACK:</b> AI · RAG · React · Supabase<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // PROTOTYPE</code>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <br/>
-      <code>PROJECT // BHARAT BEYOND</code><br/>
-      ────────────────────────────<br/>
-      AI-powered tourism intelligence platform designed to improve destination discovery while helping balance tourist distribution.<br/><br/>
-      <b>STACK:</b> AI · Tourism · Next.js · Supabase<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // SIH PROJECT</code>
-      <br/><br/>
-    </td>
-    <td width="50%">
-      <br/>
-      <code>PROJECT // CHANGE REHEARSAL</code><br/>
-      ────────────────────────────<br/>
-      AI-assisted developer workflow system exploring safer ways to understand, test and rehearse code changes before they reach production.<br/><br/>
-      <b>STACK:</b> AI · Developer Tools · React · IBM Bob<br/><br/>
-      <img src="assets/status-active.svg" width="10" height="10" /> <code>STATUS // HACKATHON</code>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-### `>_ CURRENTLY LEARNING`
-<br/>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <b>AI SYSTEMS</b><br/>
-      <br/>
-      • Generative AI<br/>
-      • RAG Systems<br/>
-      • AI Agents<br/>
-      • Voice AI<br/>
-      • LLM Integration<br/>
-    </td>
-    <td width="50%">
-      <b>DEVELOPMENT</b><br/>
-      <br/>
-      • Full-Stack Development<br/>
-      • Backend Architecture<br/>
-      • APIs & Integrations<br/>
-      • Database Design<br/>
-      • AI-assisted Development<br/>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-### `>_ EXPERIENCE & COMMUNITY`
-<br/>
-
-<table width="100%">
-  <tr>
-    <td width="20%"><code>CURRENT</code></td>
-    <td width="80%">
-      <b>NEURON CLUB</b><br/>
-      Technical Lead · Outreach & Marketing<br/><br/>
-      Contributing to technical initiatives, developer community activities, events, hackathons, outreach and marketing.
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-### `>_ HACKATHONS`
-<br/>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <br/>
-      <b>Smart India Hackathon</b><br/>
-      <code>PARTICIPANT</code>
-      <br/><br/>
-    </td>
-    <td width="50%">
-      <br/>
-      <b>IBM Bob Hackathon</b><br/>
-      <code>PARTICIPANT</code>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <br/>
-      <b>Vivekananda Innovation Hackathon</b><br/>
-      <code>PARTICIPANT</code>
-      <br/><br/>
-    </td>
-    <td width="50%">
-      <br/>
-      <b>Hack Divengers 2.0</b><br/>
-      <code>PARTICIPANT</code>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
+<h2 align="center"><img src="assets/anime/isagi.gif" height="64" alt="isagi" />&nbsp; 🏆 Hackathons &nbsp;<img src="assets/anime/bakugo.gif" height="64" alt="bakugo" /></h2>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+
+<b>5 hackathons · 🥉 3rd place at Hack in the Hills 2026 (16,000+ participants)</b>
+<br/><br/>
+
+| Event | Project | Role | Result |
+|---|---|---|---|
+| **Hack in the Hills 2026** | [Bayora](https://github.com/bhaveshlakhmani25-ui/Bayora_HIH2026) | Team Lead · Developer | 🥉 **3rd place** of 16,000+ participants <img src="assets/anime/nagi.gif" height="40" alt="nagi" /> |
+| **Smart India Hackathon 2026** | Bharat Beyond | Co-Lead · Frontend & Backend | ✅ Qualified for Round 2 |
+| **Avishkar Hackathon** | — | — | ✅ Cleared Round 1 (PDF submission) |
+| **Hack Divengers 2.0** | [Traffic Pulse India](https://github.com/bhaveshlakhmani25-ui/trafficpulse-india) | — | Participant |
+| **IBM Bob Hackathon** | [Change Rehearsal](https://github.com/bhaveshlakhmani25-ui/ibm-bob-hackathon) | — | Participant |
+
 </div>
 
-<br/><br/>
-### `>_ GITHUB ACTIVITY`
-<br/>
+---
 
-<table width="100%">
-  <tr>
-    <td width="58%" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=bhaveshlakhmani25-ui&bg_color=11182B&title_color=F4F7FF&text_color=A7B0C3&icon_color=67E8F9&border_color=26324A&hide_border=false&show_icons=true&rank_icon=github&custom_title=Bhavesh%27s%20GitHub%20Stats" alt="Bhavesh's GitHub Stats" width="100%" />
-    </td>
-    <td width="2%"></td>
-    <td width="40%" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaveshlakhmani25-ui&layout=compact&bg_color=11182B&title_color=F4F7FF&text_color=A7B0C3&border_color=26324A&hide_border=false&custom_title=Most%20Used%20Languages" alt="Most Used Languages" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" height="16"></td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com/?user=bhaveshlakhmani25-ui&theme=dark&background=11182B&border=26324A&currStreakNum=F4F7FF&currStreakLabel=A7B0C3&sideNums=F4F7FF&sideLabels=A7B0C3&dates=69758C&ring=67E8F9&fire=11182B&stroke=11182B&hide_border=false" alt="GitHub Streak" width="80%" />
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-### `>_ CONTRIBUTION TELEMETRY`
-<br/>
-
-<table width="100%">
-  <tr>
-    <td align="center">
-      <br/>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/github-snake-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/github-snake-dark.svg" />
-        <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/github-snake-dark.svg" />
-      </picture>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
+<h2 align="center"><img src="assets/anime/levi.gif" height="64" alt="levi" />&nbsp; 🧪 Selected Projects</h2>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Bayora** 🥉 | Proves an AI red-team test was fair: blind red-vs-blue eval with a verifiable receipt | Python · eBPF |
+| **Traffic Pulse India** | AI traffic intelligence for urban mobility | AI · Computer Vision |
+| **DentalPlan AI** | Treatment-planning copilot for dentists | AI · RAG · React · Supabase |
+| **Bharat Beyond** | AI tourism discovery that balances tourist crowds | AI · Next.js · Supabase |
+| **Change Rehearsal** | Rehearse code changes safely before production | AI · React · IBM Bob |
+
+<a href="https://github.com/bhaveshlakhmani25-ui?tab=repositories">Browse all repositories →</a>
+
 </div>
 
-<br/><br/>
-### `>_ CONNECT`
-<br/>
+---
 
-<table width="100%">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/bhaveshlakhmani25-ui">
-        <img src="https://img.shields.io/badge/GITHUB-11182B?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub" />
-      </a>
-      &nbsp;&nbsp;
-      <a href="https://www.linkedin.com/in/bhavesh-lakhmani-40099835a">
-        <img src="https://img.shields.io/badge/LINKEDIN-11182B?style=for-the-badge&logo=linkedin&logoColor=67E8F9" alt="LinkedIn" />
-      </a>
-      &nbsp;&nbsp;
-      <a href="mailto:bhaveshlakhmani25@gmail.com">
-        <img src="https://img.shields.io/badge/EMAIL-11182B?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Email" />
-      </a>
-    </td>
-  </tr>
-</table>
+<h2 align="center"><img src="assets/anime/mikasa.gif" height="64" alt="mikasa" />&nbsp; 🌐 Community</h2>
 
-<br/><br/>
+<p align="center">
+  <b>Neuron Club</b> · Technical Lead, Outreach & Marketing<br/>
+  Running developer events, hackathons and outreach.
+</p>
 
-<div align="center">
-  <small><code>SYSTEM.STATUS = "ALWAYS BUILDING. ALWAYS LEARNING."</code></small>
-</div>
+---
+
+<h2 align="center"><img src="assets/anime/deku.gif" height="64" alt="deku" />&nbsp; ⌘ Commit Activity</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph" />
+</p>
+
+---
+
+<h2 align="center">💭 Dev Quote</h2>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
+</p>
+
+---
+
+<h2 align="center"><img src="assets/anime/erwin.gif" height="64" alt="erwin" />&nbsp; 🤝 Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/bhaveshlakhmani25-ui"><img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/bhavesh-lakhmani-40099835a"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:bhaveshlakhmani25@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email" /></a>
+</p>
