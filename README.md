@@ -88,6 +88,10 @@
   <img src="https://raw.githubusercontent.com/bhaveshlakhmani25-ui/bhaveshlakhmani25-ui/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph" />
 </p>
 
+<p align="center">
+  <img src=".github/assets/metrics-activity.svg" alt="Recent GitHub activity" />
+</p>
+
 ---
 
 <h2 align="center"><img src="assets/anime/allmight.gif" height="64" alt="allmight" />&nbsp; 💭 Dev Quote</h2>
