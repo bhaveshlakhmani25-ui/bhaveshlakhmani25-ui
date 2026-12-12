@@ -1,0 +1,30 @@
+name: Metrics
+
+# Same setup as the reference profile: lowlighter/metrics renders an activity SVG
+# and commits it to main as github-actions[bot].
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # Needs a classic PAT (read:org, read:user, repo) saved as the METRICS_TOKEN repo secret
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_days: 14
+          plugin_activity_filter: all
+          filename: .github/assets/metrics-activity.svg
+          committer_message: "Update .github/assets/metrics-activity.svg - [Skip GitHub Action]"
