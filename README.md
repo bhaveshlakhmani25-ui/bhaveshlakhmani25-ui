@@ -89,7 +89,11 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/metrics-activity.svg" alt="Recent GitHub activity" />
+  <img src=".github/assets/metrics-3d.svg" width="700" alt="3D contribution graph" />
+</p>
+
+<p align="center">
+  <img src=".github/assets/metrics-activity.svg" alt="GitHub activity and community stats" />
 </p>
 
 ---
